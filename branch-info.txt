@@ -9,13 +9,15 @@ Branches in this repo (with details):
     4351ac2 | Author: Jaden Ziga <179839509+jaden313@users.noreply.github.com> | Committer: Jaden Ziga <179839509+jaden313@users.noreply.github.com> | Date: 2025-10-07T18:50:39Z | Merge branch 'lab7'
     1df3663 | Author: Jaden Ziga <179839509+jaden313@users.noreply.github.com> | Committer: Jaden Ziga <179839509+jaden313@users.noreply.github.com> | Date: 2025-10-07T18:50:15Z | Fixing part 7
     0827a8a | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-10-07T18:32:55Z | Auto-update branch-info.txt
-- dependabot/github_actions/actions/checkout-5
-  SHA: 9b8fbf3f5a2d3a05e83898c5fbe0a1b033c7b987
-  Commits: 3
+- dependabot/github_actions/actions/checkout-6
+  SHA: 8ee50c8fc4c6c9b6f64aa765b750fdcb99dee004
+  Commits: 12
   Recent commits:
-    9b8fbf3 | Author: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com> | Committer: GitHub <noreply@github.com> | Date: 2025-10-07T17:18:47Z | Bump actions/checkout from 3 to 5
-    13585b3 | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-10-07T17:18:19Z | Auto-update branch-info.txt
-    3e200e0 | Author: Jaden Ziga <179839509+jaden313@users.noreply.github.com> | Committer: GitHub <noreply@github.com> | Date: 2025-10-07T13:18:08-04:00 | Initial commit
+    8ee50c8 | Author: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com> | Committer: GitHub <noreply@github.com> | Date: 2025-11-24T19:15:31Z | Bump actions/checkout from 3 to 6
+    8460bbf | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-11-01T17:20:29Z | Auto-update branch-info.txt
+    258a20d | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-10-07T18:51:08Z | Auto-update branch-info.txt
+    4351ac2 | Author: Jaden Ziga <179839509+jaden313@users.noreply.github.com> | Committer: Jaden Ziga <179839509+jaden313@users.noreply.github.com> | Date: 2025-10-07T18:50:39Z | Merge branch 'lab7'
+    1df3663 | Author: Jaden Ziga <179839509+jaden313@users.noreply.github.com> | Committer: Jaden Ziga <179839509+jaden313@users.noreply.github.com> | Date: 2025-10-07T18:50:15Z | Fixing part 7
 - lab7
   SHA: 55c281fa30b4b0e60a4e62588ab57018b2d34486
   Commits: 4
@@ -25,11 +27,11 @@ Branches in this repo (with details):
     13585b3 | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-10-07T17:18:19Z | Auto-update branch-info.txt
     3e200e0 | Author: Jaden Ziga <179839509+jaden313@users.noreply.github.com> | Committer: GitHub <noreply@github.com> | Date: 2025-10-07T13:18:08-04:00 | Initial commit
 - main
-  SHA: 258a20d3037a2a83d39ab2c13675bbfcdb1d8e6b
-  Commits: 10
+  SHA: 8460bbf715d015b35a30835f92fe7de6e435ae1a
+  Commits: 11
   Recent commits:
+    8460bbf | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-11-01T17:20:29Z | Auto-update branch-info.txt
     258a20d | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-10-07T18:51:08Z | Auto-update branch-info.txt
     4351ac2 | Author: Jaden Ziga <179839509+jaden313@users.noreply.github.com> | Committer: Jaden Ziga <179839509+jaden313@users.noreply.github.com> | Date: 2025-10-07T18:50:39Z | Merge branch 'lab7'
     1df3663 | Author: Jaden Ziga <179839509+jaden313@users.noreply.github.com> | Committer: Jaden Ziga <179839509+jaden313@users.noreply.github.com> | Date: 2025-10-07T18:50:15Z | Fixing part 7
     0827a8a | Author: GitHub Actions <actions@github.com> | Committer: GitHub Actions <actions@github.com> | Date: 2025-10-07T18:32:55Z | Auto-update branch-info.txt
-    13d2cce | Author: Jaden Ziga <179839509+jaden313@users.noreply.github.com> | Committer: Jaden Ziga <179839509+jaden313@users.noreply.github.com> | Date: 2025-10-07T18:32:21Z | Merge branch 'lab7'
